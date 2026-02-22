@@ -114,3 +114,41 @@ AutoUpgrade:
 <img width="1106" height="211" alt="image" src="https://github.com/user-attachments/assets/79ba1f0c-80a3-4f4b-946e-b04d3e6a3f7e" />
 
 <img width="1113" height="362" alt="image" src="https://github.com/user-attachments/assets/df3d6e2f-7e79-4f55-89f6-ae470eee96ed" />
+
+### As we can see job for upgradation has been finished. Now let us do some port upgrade checks and jobs.
+
+# 14. Let us do the post upgrade invalid object compilation and gather dictionary stats:
+
+<img width="957" height="532" alt="image" src="https://github.com/user-attachments/assets/e0247855-51df-4aab-9106-7eac957ce63e" />
+
+<img width="891" height="686" alt="image" src="https://github.com/user-attachments/assets/776115e9-8cc3-4c3f-9c3c-0982266207ef" />
+
+<img width="997" height="103" alt="image" src="https://github.com/user-attachments/assets/56889814-e731-4f10-b13c-d33461ff5a3e" />
+
+# 15. Let us check the timezone:
+
+### In our case the current timezone and latest timezone is same so we need not to do anything. If it is found different then the current timezone need to be updated.
+
+<img width="865" height="136" alt="image" src="https://github.com/user-attachments/assets/12666627-f3c6-4ecf-b1e4-a7afcf0e3075" />
+
+<img width="977" height="198" alt="image" src="https://github.com/user-attachments/assets/c92c7f75-7542-4250-a308-2a0cbf8f9e13" />
+
+# 16. Now check the database version and mode:
+
+<img width="1016" height="433" alt="image" src="https://github.com/user-attachments/assets/1814a0e5-3d2f-4d38-9e0e-f8735d75a76f" />
+
+# 17. As we can see our database has been upgraded to 19c but it is still compatible to 12.1.0.2.0 as we need confirmation from all application team for full compatibility and we still have a restrore point incase anything goes wrong with upgradation and we can always get back to backward with restore point.
+
+<img width="1217" height="367" alt="image" src="https://github.com/user-attachments/assets/58a0f415-ce65-428a-8194-6facdd6f0147" />
+
+# 18. If we get permission from client to set new compatibility of 19.0.0 we need to delete the restore point first and set the compatibility parameter to spfile and bounce the database to set compatibility:
+
+<img width="1000" height="201" alt="image" src="https://github.com/user-attachments/assets/fde31ba8-1f47-48f7-94ef-751edc153b13" />
+
+<img width="981" height="156" alt="image" src="https://github.com/user-attachments/assets/c510200f-53b8-44e6-b6ab-372a3463cd9d" />
+
+<img width="868" height="100" alt="image" src="https://github.com/user-attachments/assets/2fb81d57-e445-48fc-8650-b20c15d125fa" />
+
+<img width="1060" height="506" alt="image" src="https://github.com/user-attachments/assets/af0536c8-5496-45a0-815e-f3d5368283ca" />
+
+### Finally our database is fully upgraded to 19c.
