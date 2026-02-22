@@ -112,3 +112,6 @@ AutoUpgrade:
 <img width="1142" height="341" alt="image" src="https://github.com/user-attachments/assets/16ca2660-8346-437b-9ceb-b34ad2f02685" />
 
 <img width="1086" height="382" alt="image" src="https://github.com/user-attachments/assets/8271fda4-996e-4b1f-99ee-f24154acb1f4" />
+
+<img width="1117" height="552" alt="image" src="https://github.com/user-attachments/assets/3d6fc0fb-0a2c-40f8-91ea-2ba679bc26e6" />
+
