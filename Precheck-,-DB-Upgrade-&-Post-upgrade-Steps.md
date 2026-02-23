@@ -1,7 +1,7 @@
 ## I want to upgrade:
 
 * Source DB (12cR1 / 12.2) → zoho
-* Target Version (19c) → prod home
+* Target Version (19c) → prod
 
 * 19c ORACLE_HOME → /u01/app/oracle/product/19.0.0/dbhome_1
 * 12c ORACLE_HOME → /u02/app/oracle/product/12.2.0/dbhome_1
