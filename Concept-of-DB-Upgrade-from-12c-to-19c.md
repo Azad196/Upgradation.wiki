@@ -6,11 +6,11 @@ Oracle 19c is the Long Term Release (LTR) and widely used in production environm
 
 Upgrading from 12c to 19c ensures:
 
-# * Better performance
-# * Improved security
-# * Long-term support
-# * Stability and bug fixes
-# * New features
+* Better performance
+* Improved security
+* Long-term support
+* Stability and bug fixes
+* New features
 
 # Why Upgrade from 12c to 19c?
 
